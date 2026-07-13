@@ -1,0 +1,17 @@
+{
+  "name": "Caddy Tracker",
+  "short_name": "Caddy Tracker",
+  "description": "Track caddy loops, money earned, rolling averages, and session history.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#76bd3a",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
