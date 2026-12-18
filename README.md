@@ -1,6 +1,8 @@
 # Caddy Tracker Web
 
 Mobile-friendly React + Vite + Tailwind CSS version of Caddy Tracker.
+- Stores all data locally the browser. View the demo here:
+  https://caddytracker.netlify.app/
 
 ## Features
 
